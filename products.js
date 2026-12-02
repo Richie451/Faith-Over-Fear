@@ -3,7 +3,7 @@ const PRODUCTS=[
   {id: 1, name:"Faith Over Fear Jersey",category:"Jersey",price:300.00,image:"jersey.jpeg",
         hue: 24, featured: true, description:"Blue and white V-neck athletic jersey featuring bold 'Faith Over Fear' chest lettering, gothic cross graphic, and '19' sleeve details"
     },
-    {id:2,name:"Faith Over Fear Black jersey",category:"Jersey",price:300.00,image:"jersey black front.JPG",
+    {id:2,name:"Faith Over Fear Black jersey",category:"Jersey",price:300.00,image:"jersey black front.jpg",
         hue: 24, featured: false, description:""
     },
     {id: 3, name:"Faith Over Fear Pink Tee",category:"T-Shirt",price:250.00,image:"pink tee 1.jpg",
