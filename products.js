@@ -1,33 +1,34 @@
 const PRODUCTS=[
-    {id: 1, name:"Faith Over Fear Jersey",category:"Jersey",price:300.00,image:"images/jersey.jpeg",
-        hue: 24, featured: true, description:"Iphone 18 pro"
+    
+  {id: 1, name:"Faith Over Fear Jersey",category:"Jersey",price:300.00,image:"jersey.jpeg",
+        hue: 24, featured: true, description:"Blue and white V-neck athletic jersey featuring bold 'Faith Over Fear' chest lettering, gothic cross graphic, and '19' sleeve details"
     },
-    {id:2,name:"Faith Over Fear Black jersey",category:"Jersey",price:300.00,image:"images/jersey black front.JPG",
-        hue: 24, featured: false, description:"Iphone 18 pro"
+    {id:2,name:"Faith Over Fear Black jersey",category:"Jersey",price:300.00,image:"jersey black front.JPG",
+        hue: 24, featured: false, description:""
     },
-    {id: 3, name:"Faith Over Fear Jersey",category:"T-Shirt",price:300.00,image:"images/pink tee 1.jpg",
-        hue: 24, featured: true, description:"Iphone 18 pro"
+    {id: 3, name:"Faith Over Fear Pink Tee",category:"T-Shirt",price:250.00,image:"pink tee 1.jpg",
+        hue: 24, featured: true, description:"Relaxed-fit pastel pink crewneck t-shirt finished with a signature gothic emblem printed on the chest"
     },
-     {id: 4, name:"Faith Over Fear Jersey",category:"T-Shirt",price:300.00,image:"images/pink tee 3.jpg",
-        hue: 24, featured: false, description:"Iphone 18 pro"
+     {id: 4, name:"Faith Over Pink Tee",category:"T-Shirt",price:250.00,image:"pink tee 3.jpg",
+        hue: 24, featured: false, description:"Relaxed-fit pastel pink crewneck t-shirt finished with a signature gothic emblem printed on the chest"
     },
-     {id: 5, name:"Faith Over Fear Jersey",category:"T-Shirt",price:300.00,image:"images/white tee 1.jpg",
-        hue: 24, featured: true, description:"Iphone 18 pro"
+     {id: 5, name:"Faith Over Fear White Tee",category:"T-Shirt",price:250.00,image:"white tee 1.jpg",
+        hue: 24, featured: true, description:"Crisp white everyday t-shirt featuring a bold blue 'Faith Over Fear' cross graphic across the chest"
     },
-     {id: 6, name:"Faith Over Fear Jersey",category:"T-Shirt",price:300.00,image:"images/white tee 3.jpg",
-        hue: 24, featured: false, description:"Iphone 18 pro"
+     {id: 6, name:"Faith Over Fear White Tee",category:"T-Shirt",price:250.00,image:"white tee 3.jpg",
+        hue: 24, featured: false, description:"Crisp white everyday t-shirt featuring a bold blue 'Faith Over Fear' cross graphic across the chest"
     },
-     {id: 7, name:"Faith Over Fear Jersey",category:"T-Shirt",price:300.00,image:"images/white tee 2.jpg",
-        hue: 24, featured: false, description:"Iphone 18 pro"
+     {id: 7, name:"Faith Over Fear White Tee",category:"T-Shirt",price:250.00,image:"white tee 2.jpg",
+        hue: 24, featured: false, description:"Crisp white everyday t-shirt featuring a bold blue 'Faith Over Fear' cross graphic across the chest"
     },
-     {id: 8, name:"Faith Over Fear Jersey",category:"T-Shirt",price:300.00,image:"images/white tee 4.jpg",
-        hue: 24, featured: true, description:"Iphone 18 pro"
+     {id: 8, name:"Faith Over Fear White Tee",category:"T-Shirt",price:250.00,image:"white tee 4.jpg",
+        hue: 24, featured: true, description:"Crisp white everyday t-shirt featuring a bold blue 'Faith Over Fear' cross graphic across the chest"
     },
-     {id: 9, name:"Faith Over Fear Jersey",category:"T-Shirt",price:300.00,image:"images/pink tee.jpg",
-        hue: 24, featured: false, description:"Iphone 18 pro"
+     {id: 9, name:"Faith Over Fear Pink Tee",category:"T-Shirt",price:250.00,image:"pink tee.jpg",
+        hue: 24, featured: false, description:"Relaxed-fit pastel pink crewneck t-shirt finished with a signature gothic emblem printed on the chest"
     },
-     {id: 10, name:"Faith Over Fear Jersey",category:"Cap",price:300.00,image:"images/black cap.jpg",
-        hue: 24, featured: false, description:"Iphone 18 pro"
+     {id: 10, name:"Faith Over Fear Black Cap",category:"Cap",price:150.00,image:"black cap.jpg",
+        hue: 24, featured: false, description:""
     },
    
    
