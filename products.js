@@ -36,7 +36,7 @@ const PRODUCTS=[
 const CATEGORIES=[...new Set(PRODUCTS.map(p=> p.category))];
 
 function formatPrice(n){
-    return "$" + n.toFixed(2);
+    return "GHC" + n.toFixed(2);
 }
 function productMedia(p){
     if(p.image){
