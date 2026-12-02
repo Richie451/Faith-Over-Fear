@@ -144,8 +144,8 @@ gradient(135deg, #c9b79c, #8a7356); }
 .perks { border-block: 1px solid var(--border); background: var(--surface); }
 .perks-grid { display: grid; grid-template-columns: repeat(3, 1fr);
 text-align:center; padding: 1.5rem 0; }
+.perks-grid div { display:flex; flex-direction:column;}
 .perks-grid span { color: var(--muted); font-size: .9rem; }
-.perks-grid span { color: #fef3c7; font-size: .9rem; }
 /* ---------- Sections ---------- */
 .section { padding: clamp(3rem, 6vw, 5rem) 0; }
 .section-alt { background: var(--alt); }
